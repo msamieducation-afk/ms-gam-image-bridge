@@ -8,6 +8,7 @@ version = "1.0.0"
 description = "MS GAM Image Generator Bridge - local bridge connecting Claude Code and Google Antigravity to Google Gemini and ChatGPT/OpenAI image generation."
 readme = "README.md"
 requires-python = ">=3.12"
+license = { file = "LICENSE" }
 dependencies = [
     "PySide6>=6.8.0",
     "fastapi>=0.115.0",

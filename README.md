@@ -72,3 +72,7 @@ The profile folder holds a live sign-in. **Never share it or commit it.** The lo
 ## Build and test
 
 See [INSTALL.md](INSTALL.md) for the EXE and installer. Tests: `.\.venv\Scripts\python.exe -m pytest`.
+
+## License
+
+[MIT](LICENSE)
